@@ -46,12 +46,7 @@ function initMotion() {
     }), { threshold: .12 });
     revealTargets.forEach(target => { target.classList.add('reveal'); observer.observe(target); });
   }
-  const typed = document.querySelector('#typedName');
-  if (typed) {
-    const name = 'Dhirendra Dubey'; let index = 0;
-    const type = () => { if (index <= name.length) { typed.textContent = name.slice(0, index++); setTimeout(type, 105); } };
-    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setTimeout(type, 350); else typed.textContent = name;
-  }
+  // The hero name is rendered directly in index.html so it never disappears on reload.
 }
 
 /* ===== projects.js ===== */
